@@ -9,6 +9,8 @@
 - Entry fee: null (GRATIS, per task brief; fee verified via API by coordinator)
 - Account: @rapid-pika-70, wallet 8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr
 - Repo: https://github.com/Shanumameyra/dinner-table-argument-line
+- Commit final: 73491c467c4ca5acd05729f10da1f55bbb85cb62 (branch main, pushed, remote HEAD cocok)
+- GitHub About: homepage https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1, topic `makefun`
 - Kit bundle sha256: 4f0378b283c79323a77c8577e6a1f29658e2648bac4508db716ffc00c9f6241f
 - Harness: program/v1, runtimes node22 / python3.13; entrypoint main.py at repo root
 - Gate: /output/entry.txt, UTF-8, 1–180 chars, single line
